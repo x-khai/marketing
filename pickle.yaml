@@ -1,0 +1,10 @@
+# 오늘의 핫이슈 홍보 전광판 목록
+# show: true 이고 mode: release 인 항목만 배너에 노출됩니다.
+# link 를 비우면("") 클릭 없이 문구만 흐릅니다.
+
+contents:
+  - title: "9회말환생"
+    show: true       # true:노출,false:숨김
+    mode: release # release | draft | test
+    msg: "구글플레이 게임 '9회말환생' 출시 임박"
+    link: "https://play.google.com/store/apps/details?id=com.sykland.ninthinningrebirth"
