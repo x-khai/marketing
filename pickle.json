@@ -1,8 +1,9 @@
+
 {
-  contents=[
+  "contents": [
     {
-      msg="9회말환생",
-      link="https://play.google.com/store/apps/details?id=com.sykland.ninthinningrebirth"
-    },
+      "msg": "9회말환생",
+      "link": "https://play.google.com/store/apps/details?id=com.sykland.ninthinningrebirth"
+    }
   ]
 }
